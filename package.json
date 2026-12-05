@@ -1,0 +1,15 @@
+{
+  "name": "personal-os-pwa",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Zero-build offline-first Personal OS PWA",
+  "scripts": {
+    "generate-icons": "node scripts/generate-icons.mjs",
+    "serve": "node scripts/serve.mjs",
+    "check:spec": "node scripts/check-spec.mjs",
+    "test:unit": "node --test tests/state.test.mjs",
+    "test:e2e": "node tests/e2e.mjs",
+    "test": "npm run check:spec && npm run test:unit && npm run test:e2e"
+  }
+}
