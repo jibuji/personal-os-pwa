@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0f1115">
+  <title>Install Personal OS</title>
+  <link rel="manifest" href="./manifest.json">
+</head>
+<body>
+  <p>Personal OS install helper. Keep this page open, then use Chrome menu → Install and create shortcut → Install.</p>
+  <script>
+    if ('serviceWorker' in navigator) navigator.serviceWorker.register('../../sw.js', { scope: '../../' }).catch(() => {});
+  </script>
+</body>
+</html>
